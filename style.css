@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap');
+:root {
+    --main-bg-color:#2874f0;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    height: 65px;
+    background-color: var(--main-bg-color);
+    font-family: 'Lato', sans-serif;
+    
+}
+nav{
+    display: flex;
+
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo img{
+    width: 135px;
+    padding: 0 25px;
+}
+nav ul{
+    height: 58px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+nav ul li{
+    list-style: none;
+    padding: 0 23px;
+
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    color: rgb(247, 241, 241);
+    font-weight: 900;
+    
+}
+.search{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -11px;
+}
+.search input{
+        width: 600px;
+        height: 31px;
+        border-radius: 5px;
+        margin: 0 56px 0 56px;
+        font-weight: 600;
+        font-size: medium;
+        padding: 0 12px;
+
+
+}
+.slider{
+    margin:0;
+    width: 100vw;
+    margin: 0;
+
+}
+.slider img{
+    width: 100%;
+    height: auto;
+    display: block;
+
+}
+.container{
+    min-height: calc(100vh - 58px - 12vh);
+}
+footer{
+    height: 12vh;
+    background-color: var(--main-bg-color) ;
+    color: white;
+    font-family: 'Lato', sans-serif;
+}
+
+.search-icon{
+width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.6rem;
+    cursor: pointer;
+   margin-left: -110px;
+    color: #0f1111;
+}
+.search-icon:hover{
+font-size:larger
+}
+
+
+.category-section {
+    background-color: #f0f5ff; /* Halki blue background */
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px auto;
+    width: 95%;
+    font-family: sans-serif;
+}
+
+.card-container {
+    display: flex;       /* Ek line mein lane ke liye */
+    gap: 20px;           /* Cards ke beech ki jagah */
+    justify-content: space-evenly;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    text-align: center;
+    flex: 1;             /* Sabko barabar jagah milegi */
+    max-width: 200px;
+}
+
+.card img {
+    width: 100%;         /* Image box ke andar fit rahegi */
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-weight: bold;
+    color: #444;
+}
+
+
+
+
+
+
+
+
+footer{
+    margin: 15px;
+}
+.foot-panel{
+    background-color:white;
+    color: black;
+    height: 59px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+.foot-panel2{
+    background-color:white;
+color: black;
+height: 500px;
+display: flex;
+justify-content: space-evenly;
+
+}
+ul{
+    margin-top: 20px;
+}
+
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: black;
+}
+.foot-panel3{
+    background-color:white;
+    color: black;
+    border-top: 0.5px solid white;
+    height: 68px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{ background-image:url("amazons_logo.png.png") ;
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+    
+
+}
+.foot-panel4{
+    background-color:white;
+    color: black;
+    height: 80px;
+     font-size: o.7rem;
+    text-align: center;
+   
+}
+.pages{
+padding-top: 25px;}
+.copyright{
+   
+    padding-top: 5px;
+}
+
+
+
+foot-panel2 ul p a{
+    gap:40px;
+}
+
+
+.add-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    margin-left: 100px;
+    height: 25px;
+}
+.add-first{
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 100px;
+    padding-top: 16px;
+    
+}
+.btn{
+    margin-left: 500px;
+    
+
+    
+
+}
